@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Muscu</title>
+  <meta name="theme-color" content="#0f1115">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Muscu">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icones/icone-180.png">
+  <link rel="icon" href="icones/icone-192.png">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div id="alerte" role="alert" hidden></div>
+  <main id="ecran"><noscript>Cette appli a besoin de JavaScript.</noscript></main>
+  <div id="bas">
+    <section id="minuteur" aria-label="Minuteur de repos" hidden></section>
+    <nav aria-label="Écrans">
+      <button data-action="ecran" data-ecran="seance">Séance</button>
+      <button data-action="ecran" data-ecran="progres">Progrès</button>
+      <button data-action="ecran" data-ecran="reglages">Réglages</button>
+    </nav>
+  </div>
+</body>
+</html>
